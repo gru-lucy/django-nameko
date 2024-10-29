@@ -1,5 +1,6 @@
 from __future__ import absolute_import, unicode_literals
 
+import utils.session
 from .rpc import ClusterRpcProxyPool, destroy_pool, get_pool, dispatch, get_event_dispatcher
 
 __all__ = [
